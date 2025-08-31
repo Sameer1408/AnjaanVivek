@@ -1,0 +1,115 @@
+.detailDiv{
+    width: 100%;
+    height: 100vh;
+    display: flex;      
+}
+
+.paintingDiv{
+    width: 50%;
+        /* border: 1px solid; */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(208, 208, 208);
+  padding-bottom: 10px;
+}
+
+.painting_full{
+    width: 90%;
+    height: 90%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin:30px;
+}
+
+
+.painting_about {
+  width: 60%;
+  min-height: 100vh;
+  /* margin: 40px auto; */
+  padding: 40px;
+  /* background: linear-gradient(135deg, #fff3e0, #ffe0b2); */
+  /* border-radius: 20px; */
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); */
+  font-family: "Georgia", serif;
+  color: #3e2723;
+  line-height: 1.8;
+  position: relative;
+  overflow: hidden;
+  transition: transform 1s ease-in-out;
+}
+
+/* Title Styling */
+.painting_about h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #bf360c;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* Paragraph Styling */
+.painting_about p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Scroll animation effect */
+.painting_about.scroll-up {
+  transform: translateY(-50px);
+  opacity: 0.9;
+}
+
+.painting_about.scroll-down {
+  transform: translateY(50px);
+  opacity: 0.9;
+}
+
+/* Add a subtle decorative background */
+.painting_about::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+  opacity: 0.1;
+  transform: rotate(25deg);
+}
+
+.image_option{
+    display: flex;
+    margin: auto;    
+    gap: 10px;
+}
+
+.small-image-box{
+    width: 50px;
+    height: 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+}
+
+.small-image-box-active{
+    width: 50px;
+    height: 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px 2px olive;
+}
+
+.detailPainting h1{
+  font-size: 8vw;
+  color:black;
+}

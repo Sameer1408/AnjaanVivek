@@ -1,0 +1,72 @@
+.backgroundPainging {
+    background-image: url("../images/painting1.jpg");
+    background-size: cover;
+    /* makes it cover the div */
+    background-position: center;
+    height: 100vh;
+    /* full viewport height */
+    width: 100%;
+    z-index: 0;
+}
+
+/* .backgroundPainging::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(42, 42, 42, 0.676);
+} */
+
+
+.backgroundPaingingDiv {
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    font-size: clamp(2rem, 14vw, 8rem);
+    /* min, preferred, max */
+    color: rgba(255, 255, 255, 0.6);
+    font-family: "Abril Fatface", serif;
+    font-weight: 300;
+    padding: 20px 20px 0px 20px;
+}
+
+h4 {
+    text-align: center;
+    font-size: clamp(1rem, 8vw, 4rem);
+    color: rgb(255, 255, 255);
+    padding: 0px 20px 0px 20px;
+    font-family: "The Nautigal", cursive;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.artistImage1 {
+    /* border: 1px solid white; */
+    position: fixed;
+    bottom: 0px;
+    height: 50vh;
+    width: 100%;
+    background-image: url("../images/artist_photo1-removebg-preview.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    filter: grayscale(100%);
+}
+
+.loadingPageContinueButton {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    /* background-color: #15ff00; */
+    /* color: white !important; */
+}

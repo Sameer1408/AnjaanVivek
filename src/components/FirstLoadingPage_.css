@@ -1,0 +1,100 @@
+.backgroundPainging {
+    background-image: url("../images/erawat.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    z-index: 0;
+    display: flex;
+    flex-direction: row;
+}
+
+.backgroundPainging h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 6vw;
+    color: rgba(255, 255, 255, 0.6);
+    font-family: "Abril Fatface", serif;
+    font-weight: 300;
+    padding: 20px 20px 0px 20px;
+}
+
+.left_div_backgroundPainging {
+    width: 50%;
+    text-align: center;
+}
+
+.loadingPageContinueButton_ {
+    margin-top: 20px;
+}
+
+.right_div_backgroundPainging {
+    position: relative;
+    width: 50%;
+}
+
+.artist_photo {
+    position: absolute;
+    bottom: 0px;
+    height: 90vh;
+    width: 100%;
+    background-image: url("../images/artist_photo1-removebg-preview.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    filter: grayscale(100%);
+}
+
+
+.MbackgroundPainging {
+    display: none;
+}
+/* 
+@media (max-width: 600px) {
+    .backgroundPainging {
+        display: none;
+    }
+
+    .MbackgroundPainging {
+      
+        background-image: url("../images/painting1_bg.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        width: 100%;
+        z-index: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Martist_photo {
+        position: absolute;
+        bottom: 0px;
+        height: 55vh;
+        width: 100%;
+        background-image: url("../images/artist_photo1-removebg-preview.png");
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        filter: grayscale(100%);
+    }
+
+    
+    .MloadingPageContinueButton {
+        position: fixed;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .MbackgroundPainging h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 13.65vw;
+    color: rgba(255, 255, 255, 0.6);
+    font-family: "Abril Fatface", serif;
+    font-weight: 300;
+    padding: 20px 20px 0px 20px;
+}
+
+} */
